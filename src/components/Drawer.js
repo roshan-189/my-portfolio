@@ -31,9 +31,9 @@ export default function Drawer({
   isMobile = false,
   anchor = 'left',
   profile = {
-    name: 'Siddu B R',
+    name: 'Roshan J Naik',
     role: 'Frontend Developer',
-    avatarUrl: '/ddi.jpg',
+    avatarUrl: '/ros.jpg',
   },
   links = [
     { id: 'home', label: 'Home', icon: <HomeIcon /> },
@@ -42,9 +42,9 @@ export default function Drawer({
     { id: 'contact', label: 'Contact', icon: <ContactSupportIcon /> },
   ],
   socials = [
-    { id: 'github', icon: <GitHubIcon />, href: 'https://github.com/Siddu-119/my-portfolio' },
+    { id: 'github', icon: <GitHubIcon />, href: 'https://github.com/Roshan J Naik-119/my-portfolio' },
     { id: 'instagram', icon: <InstagramIcon />, href: 'https://instagram.com/your_instagram_username' },
-    { id: 'email', icon: <MailOutlineIcon />, href: 'mailto:siddu19112007@gmail.com' },
+    { id: 'email', icon: <MailOutlineIcon />, href: 'mailto:roshanjnk8@gmail.com' },
   ],
 }) {
   const theme = useTheme();

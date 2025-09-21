@@ -6,7 +6,7 @@ import Button from '@mui/material/Button';
 
 export default function Home() {
   // Typing animation for name and role
-  const name = 'I AM SIDDU B R';
+  const name = 'I AM Roshan J Naik';
   const roles = ['I am Designer', 'I am Frontend Developer'];
   const [typedName, setTypedName] = useState('');
   const [showRole, setShowRole] = useState(false);
@@ -68,7 +68,7 @@ export default function Home() {
         textAlign: 'center',
         minHeight: '100vh',
         height: '100vh',
-        backgroundImage: `url("/red.jpeg")`,
+        backgroundImage: `url("/red.jpg")`,
         backgroundSize: '100% 100%',
         backgroundPosition: 'center center',
         backgroundRepeat: 'no-repeat',
