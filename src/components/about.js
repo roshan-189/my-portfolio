@@ -179,7 +179,7 @@ Driven by a desire to create meaningful digital experiences, I'm eager to join d
                      Thenkila Puttur 574202
                     </Typography>
                   </Box>
-                  <Box component="td">2023</Box>
+                  <Box component="td">2021</Box>
                   <Box component="td">
                     <Chip 
                       label="75%" 
